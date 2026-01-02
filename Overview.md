@@ -11,6 +11,8 @@ Some of said ideas are:
 4. "Objects" as data, not modules.
 5. Sane, modern defaults.
 
+Special shoutout for Godot for the idea of error codes.
+
 ## Paradigms
 
 Magma is not definable only by what it tries to be, but also by what it tries not to become.
