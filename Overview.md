@@ -2,7 +2,7 @@
 
 ## Inspirations
 
-Magma is a language born from the ideas expressed by Go and Zig, as well as a spiritual successor of [XSTD](https://github.com/wAIfu-DEV/XSTD) which is a standard library alternative for C making use of those ideas.
+Magma is a language born from the ideas expressed by Go and Zig, as well as a spiritual successor and next logical step of [XSTD](https://github.com/wAIfu-DEV/XSTD) which is a standard library alternative for C making use of those ideas.
 
 Some of said ideas are:
 1. explicit and forced error handling
