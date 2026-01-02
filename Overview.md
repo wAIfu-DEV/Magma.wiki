@@ -9,6 +9,7 @@ Some of said ideas are:
 2. low-level capabilities while having a modern, high-level standard library
 3. no hidden allocations
 4. "Objects" as data, not modules
+5. Sane, modern defaults
 
 ## Paradigms
 
