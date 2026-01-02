@@ -5,9 +5,9 @@
 Magma is a language born from the ideas expressed by Go and Zig, as well as a spiritual successor and next logical step of [XSTD](https://github.com/wAIfu-DEV/XSTD) which is a standard library alternative for C making use of those ideas.
 
 Some of said ideas are:
-1. explicit and forced error handling
-2. low-level capabilities while having a modern, high-level standard library
-3. no hidden allocations
+1. Explicit and forced error handling
+2. Low-level capabilities while having a modern, high-level standard library
+3. No hidden allocations
 4. "Objects" as data, not modules
 5. Sane, modern defaults
 
