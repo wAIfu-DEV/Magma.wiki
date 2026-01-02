@@ -23,4 +23,4 @@ What Magma aspires to be:
 2. A generalist tool, allowing for any program to be written in it, for any cases.
 
 What it tries not to be:
-1. A melting pot of bad decisions having to coexist because of legacy code codebases.
+1. A melting pot of bad decisions having to coexist because of legacy codebases.
