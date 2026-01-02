@@ -19,7 +19,7 @@ main() void:
 
 Let's go through the example line-by-line.
 
-### 1. `mod main`
+## 1. `mod main`
 Every Magma .mg file must start with a module name declaration.
 
 `mod` is a keyword, every module name declaration must start with this keyword.
